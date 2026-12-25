@@ -1,6 +1,6 @@
-# OSV Patchpilot
+# Dependabot Lens
 
-**Dependabot tells you a dependency changed. OSV Patchpilot tells you what that change means — with tests, deterministic OSV assessment, source evidence, and a review comment you can audit.**
+**Dependabot tells you a dependency changed. Dependabot Lens tells you what that change means — with tests, deterministic OSV assessment, source evidence, and a review comment you can audit.**
 
 [![live demo](https://img.shields.io/badge/live%20demo-PR%20%2311-brightgreen)](https://github.com/zakiansari07-art/testing_osv_patchpilot/pull/11)
 [![tests](https://img.shields.io/badge/tests-175%20passing-brightgreen)](tests/)
@@ -8,7 +8,7 @@
 [![schema](https://img.shields.io/badge/report%20schema-v6-informational)](vulnerability_agent/validation/)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-OSV Patchpilot is a read-only reviewer for Dependabot pull requests. It checks out the exact base and PR revisions, runs both test suites, compares resolved dependencies against OSV, retrieves likely source usages, and produces a validated JSON evidence report. An LLM then explains that evidence in a compact PR comment — but it never gets to decide whether a version is vulnerable.
+Dependabot Lens is a read-only reviewer for Dependabot pull requests. It checks out the exact base and PR revisions, runs both test suites, compares resolved dependencies against OSV, retrieves likely source usages, and produces a validated JSON evidence report. An LLM then explains that evidence in a compact PR comment — but it never gets to decide whether a version is vulnerable.
 
 The review flow does not push, approve, or merge anything.
 
